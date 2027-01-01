@@ -26,7 +26,7 @@
     <PackageReference Include="NvAPIWrapper.Net" Version="0.8.1.101" />
     <!-- The runtime's own packages follow the runtime's major (10.x on .NET 10). -->
     <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="10.0.15" />
-    <PackageReference Include="System.Diagnostics.PerformanceCounter" Version="10.0.15" />
+    <PackageReference Include="System.Diagnostics.PerformanceCounter" Version="10.0.16" />
   </ItemGroup>
 
   <!-- Vendor/AmdAdlx.cs: from https://github.com/epinter/adlxwrapper (MPL-2.0, Copyright Emerson
